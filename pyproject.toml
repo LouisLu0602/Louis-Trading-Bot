@@ -1,0 +1,19 @@
+[project]
+name = "coinbase-alert-bot"
+version = "0.1.0"
+description = "Coinbase alert bot that watches prices and tells you when to consider buying."
+requires-python = ">=3.11"
+dependencies = [
+  "python-dotenv>=1.0.1",
+  "requests>=2.32.3",
+]
+
+[project.scripts]
+coinbase-alert-bot = "bot.main:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["bot*"]

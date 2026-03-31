@@ -1,0 +1,2 @@
+[console_scripts]
+coinbase-bot = bot.main:main

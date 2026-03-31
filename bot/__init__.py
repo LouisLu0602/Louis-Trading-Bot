@@ -1,0 +1,2 @@
+"""Polymarket bot starter package."""
+

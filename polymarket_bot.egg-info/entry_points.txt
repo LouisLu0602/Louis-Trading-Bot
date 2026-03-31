@@ -1,0 +1,2 @@
+[console_scripts]
+polymarket-bot = bot.main:main
